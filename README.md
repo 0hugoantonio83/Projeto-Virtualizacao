@@ -122,7 +122,7 @@ nodes:
         protocol: TCP
 EOF
 
-kind create cluster --name projeto-k8s --config kind-config.yaml
+kind create cluster --name projeto-virtualizacao --config kind-config.yaml
 ```
 
 ### Passo 3: Instalar o NGINX IngressController
